@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio · Work in Progress</title>
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero / Introduction — Replace with your own details here -->
+      <div class="hero">
+        <div class="hero-content">
+          <span class="hero-badge"
+            ><i class="far fa-smile"></i> Hello, I'm</span
+          >
+          <h1>
+            <!-- 👇 CHANGE YOUR NAME HERE -->
+            <span class="highlight">Benjamin Chizorom</span>
+          </h1>
+          <p class="hero-desc">
+            <!-- 👇 CHANGE YOUR TITLE / BIO -->
+            Creative Front-end developer & designer. I build digital experiences that are
+            fast, accessible, and human. This is my functional portfolio —
+            projects and ideas in motion.
+          </p>
+          <div class="btn-group">
+            <a href="https://wa.me/+2348028682900" class="btn btn-primary"
+              ><i class="fa-brands fa-whatsapp"></i> Contact me</a
+            >
+            <a href="https://github.com" class="btn"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://linkedin.com" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://x.com/Benjaminmbabie" class="btn"><i class="fab fa-twitter"></i> X/Twitter</a>
+          </div>
+        </div>
+        <div class="hero-avatar">
+          <div class="avatar-placeholder">
+            <!-- <i class="fas fa-user-astronaut"></i> -->
+
+            
+            <!-- Replace with your own image: <img src="your-photo.jpg" style="width:100%..."> -->
+             <img src="my face.png" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- ⚠️ IMPORTANT NOTICE: WORK IN PROGRESS VISIBLE TO EVERYONE -->
+      <div class="wip-notice">
+        <i class="fas fa-hard-hat"></i>
+        <p>
+          <strong>👷‍♀️ Projects under construction · work in progress</strong> —
+          Some projects are still baking. I'm actively building and iterating.
+          Check back soon!
+        </p>
+        <span class="wip-badge"
+          ><i class="far fa-clock"></i> updating...</span
+        >
+      </div>
+
+      <!-- Filter section -->
+      <div class="filter-bar">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fas fa-th-large"></i> All projects
+          </button>
+          <button class="filter-btn" data-filter="completed">
+            <i class="fas fa-check-circle"></i> Completed
+          </button>
+          <button class="filter-btn" data-filter="wip">
+            <i class="fas fa-tools"></i> In progress
+          </button>
+        </div>
+        <div class="project-count" id="project-count">Showing 6 projects</div>
+      </div>
+
+      <!-- Projects Grid — EDIT YOUR PROJECTS BELOW (add/remove) -->
+      <div class="projects-grid" id="projectsContainer">
+
+        <!-- 
+      PROJECT CARD TEMPLATE:
+      Add class "wip" for work-in-progress cards.
+      Change data-category to "completed" or "wip" accordingly.
+      data-status text appears in the badge.
+    -->
+
+        <!-- COMPLETED PROJECT 1 (change details as you wish) -->
+        <div
+          class="project-card"
+          data-category="completed"
+          data-status="completed"
+        >
+          <div class="project-icon"><i class="fa-solid fa-house"></i></div>
+          <div class="project-title">Real Estate  Site <span class="wip-tag">completed</span> </div>
+
+          <div class="project-desc">
+            A complete real estate website built with HTML, CSS, and JavaScript. It features a responsive design, property listings, search functionality, and contact forms. The site is designed to provide users with an intuitive and seamless experience when browsing properties for sale or rent.
+          </div>
+          <div class="project-meta">
+            <span class="status-badge"><i class="fas fa-check"></i> Live</span>
+            <span class="project-links">
+              <a href="https://github.com/Chizorom92"><i class="fab fa-github"></i></a>
+              <a href="https://chizorom92.github.io/Real-estate-site/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </span>
+          </div>
+        </div>
+
+        <!-- COMPLETED PROJECT 2 -->
+        <!-- <div
+          class="project-card"
+          data-category="completed"
+          data-status="completed">
+
+          <div class="project-icon"><i class="fas fa-cart-shopping"></i></div> 
+          
+          <div class="project-title">E-Commerce Prototype <span class="wip-tag">completed</span> </div>
+          
+           <div class="project-title">E-commerce Prototype</div>
+          <div class="project-desc">
+            E-commerce prototype with smooth cart & checkout flow. Built with React & styled-components.
+          </div>
+          <div class="project-meta">
+            <span class="status-badge"><i class="fas fa-sync-alt fa-spin"></i></span>
+            <span class="project-links">
+              <a href="https://github.com/Chizorom92" target="_blank"><i class="fab fa-github"></i> </a>
+
+             <a href="https://chizorom92.github.io/Ecommerce-with-JSX/" target="_blank"> <i class="fas fa-external-link-alt"></i> </a>
+            </span>
+          </div>
+        </div> -->
+
+        <!-- WORK IN PROGRESS 1 — notice the "wip" class & data-category -->
+        <!-- <div class="project-card wip" data-category="wip" data-status="wip">
+          <div class="project-icon"><i class="fas fa-robot"></i></div>
+          <div class="project-title">
+            MindPal <span class="wip-tag">in progress</span>
+          </div>
+          <div class="project-desc">
+            AI note-taking assistant with local summarization. (LLM integration
+            WIP) Currently 70% done — refining UX.
+          </div>
+          <div class="project-meta">
+            <span class="status-badge"
+              ><i class="fas fa-sync-alt fa-spin"></i> building</span
+            >
+            <span class="project-links">
+              <i class="fab fa-github"></i>
+            </span>
+          </div>
+        </div> -->
+
+        <!-- WORK IN PROGRESS 2 -->
+        <div class="project-card wip" data-category="wip" data-status="wip">
+          <div class="project-icon"><i class="fas fa-cart-shopping"></i></div>
+          <div class="project-title">
+            E-commerce Prototype <span class="wip-tag">in progress</span>
+          </div>
+          <div class="project-desc">
+            E-commerce prototype with smooth cart & checkout flow. Built with React & styled-components.
+          </div>
+          <div class="project-meta">
+            <span class="status-badge"
+              ><i class="fas fa-check"></i> live</span>
+
+            <span class="project-links">
+              <a href="https://github.com/Chizorom92" target="_blank"><i class="fab fa-github"></i> </a>
+              <a href="https://chizorom92.github.io/Ecommerce-with-JSX/"><i class="fas fa-external-link-alt"></i></a>
+            </span>
+          </div>
+        </div>
+
+        <!-- COMPLETED PROJECT 3 -->
+        <!-- <div
+          class="project-card"
+          data-category="completed"
+          data-status="completed"
+        >
+          <div class="project-icon"><i class="fas fa-palette"></i></div>
+          <div class="project-title">HueForge</div>
+          <div class="project-desc">
+            Color palette generator for designers. Export to CSS/SCSS. Used by
+            500+ creatives.
+          </div>
+          <div class="project-meta">
+            <span class="status-badge"><i class="fas fa-check"></i> Live</span>
+            <span class="project-links">
+              <i class="fab fa-github"></i>
+              <i class="fas fa-external-link-alt"></i>
+            </span>
+          </div>
+        </div> -->
+
+        <!-- WORK IN PROGRESS 3 — more WIP for visibility -->
+        <div class="project-card wip" data-category="wip" data-status="wip">
+          <div class="project-icon"><i class="fas fa-cart-shopping"></i></div>
+          <div class="project-title"> 
+            E-commerce Site <span class="wip-tag">in progress</span>
+          </div>
+          <div class="project-desc">
+            GERA Store is a responsive e-commerce web page designed to simulate a modern online shopping experience. The project focuses on building a clean user interface, responsive layouts, and basic interactivity.
+          </div>
+          <div class="project-meta">
+           <span class="status-badge"><i class="fas fa-check"></i> Live</span>
+            <span class="project-links">
+              <a href="https://github.com/Chizorom92" target="_blank"><i class="fab fa-github"></i> </a>
+              
+              <a href="https://chizorom92.github.io/E-commerce-site/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </span>
+          </div>
+        </div>
+
+        <!-- WORK IN PROGRESS 4 -->
+        <div class="project-card wip" data-category="wip" data-status="wip">
+          <div class="project-icon"><i class="fa-brands fa-bots"></i></div>
+          <div class="project-title"> 
+            Ai Chat Site <span class="wip-tag">in progress</span>
+          </div>
+          <div class="project-desc">
+            Lumi AI is an intelligent assistant designed to help users generate ideas, solve problems, and improve productivity through AI powered conversations.
+          </div>
+          <div class="project-meta">
+           <span class="status-badge"><i class="fas fa-check"></i> Live</span>
+            <span class="project-links">
+              <a href="https://github.com/Chizorom92" target="_blank"><i class="fab fa-github"></i> </a>
+              
+              <a href="https://chizorom92.github.io/LUMI-AI/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Extra notice: still more work in progress -->
+      <div class="wip-footnote">
+        <i class="fas fa-flask"></i>
+        <span
+          ><strong>✨ Projects in the pipeline:</strong> I'm currently working
+          on a additional idea. Thanks for
+          stopping by!</span
+        >
+      </div>
+
+
+      <!-- Footer -->
+      <div class="footer">
+        <p>
+          © 2026 · Benjamin Chizorom · Gera Tech
+
+        </p>
+        <p style="margin-top: 0.8rem; font-size: 0.9rem">
+          <i class="fas fa-map-pin"></i> based in Lagos, Nigeria • Available for collab
+        </p>
+      </div>
+    </div>
+
+
+    <script src="index.js"></script>
+
+  </body>
+</html>
